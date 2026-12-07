@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4f4fb"/><stop offset="1" stop-color="#d9f3ee"/></linearGradient></defs>
+<rect width="900" height="420" rx="28" fill="url(#g)"/>
+<g stroke="#5aa7bb" stroke-width="5" stroke-dasharray="9 10" fill="none">
+<path d="M450 210 L180 95 M450 210 L720 95 M450 210 L180 325 M450 210 L720 325"/>
+</g>
+<circle cx="450" cy="210" r="92" fill="#1c6382"/>
+<circle cx="450" cy="210" r="66" fill="#ffffff" opacity=".12"/>
+<g fill="none" stroke="#fff" stroke-width="7"><circle cx="450" cy="210" r="42"/><path d="M408 210h84M450 168c-22 23-22 61 0 84M450 168c22 23 22 61 0 84M411 190h78M411 230h78"/></g>
+<g fill="#fff" stroke="#2463a6" stroke-width="5">
+<rect x="105" y="48" width="150" height="92" rx="15"/><rect x="645" y="48" width="150" height="92" rx="15"/>
+<rect x="105" y="280" width="150" height="92" rx="15"/><rect x="645" y="280" width="150" height="92" rx="15"/>
+</g>
+<g fill="#2463a6" font-family="Arial,sans-serif" font-size="22" font-weight="bold" text-anchor="middle">
+<text x="180" y="101">تعليم</text><text x="720" y="101">تواصل</text><text x="180" y="333">تجارة</text><text x="720" y="333">معلومات</text>
+</g>
+<g fill="#19a7a0"><circle cx="450" cy="210" r="7"/></g>
+</svg>
